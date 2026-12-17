@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesign.css">
+    <title>Terms &amp; Conditions — DevRecruit</title>
+    <style>
+        body {
+            align-items: flex-start;
+            padding: 40px 16px 60px;
+        }
+
+        .doc-wrap {
+            width: 100%;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* Back link */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #7f5af0;
+            text-decoration: none;
+            margin-bottom: 28px;
+            transition: opacity 0.2s;
+        }
+        .back-link:hover { opacity: 0.75; }
+        .back-link span { font-size: 1.1rem; }
+
+        /* Page header */
+        .doc-header {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 36px 36px 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        .doc-header-top {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .doc-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #7f5af0, #2cb67d);
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .doc-header h1 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #7f5af0, #2cb67d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 4px;
+        }
+
+        .doc-meta {
+            font-size: 0.8rem;
+            color: #7070a0;
+        }
+
+        .doc-intro {
+            font-size: 0.92rem;
+            color: #a0a0c0;
+            line-height: 1.75;
+        }
+
+        /* Content card */
+        .doc-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 36px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        /* TOC */
+        .toc {
+            background: rgba(127,90,240,0.08);
+            border: 1px solid rgba(127,90,240,0.2);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 36px;
+        }
+
+        .toc-title {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #7f5af0;
+            margin-bottom: 12px;
+        }
+
+        .toc ol {
+            padding-left: 18px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 24px;
+        }
+
+        .toc ol li a {
+            font-size: 0.82rem;
+            color: #a0a0c0;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .toc ol li a:hover { color: #7f5af0; }
+
+        /* Sections */
+        .doc-section {
+            margin-bottom: 36px;
+            scroll-margin-top: 24px;
+        }
+
+        .doc-section h2 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #e0e0f0;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(127,90,240,0.25);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .doc-section h2 .sec-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #7f5af0, #2cb67d);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #fff;
+            flex-shrink: 0;
+        }
+
+        .doc-section p {
+            font-size: 0.88rem;
+            color: #a0a0c0;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .doc-section ul {
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        .doc-section ul li {
+            font-size: 0.88rem;
+            color: #a0a0c0;
+            line-height: 1.8;
+            margin-bottom: 4px;
+        }
+
+        .doc-section ul li::marker { color: #7f5af0; }
+
+        .highlight-box {
+            background: rgba(127,90,240,0.08);
+            border-left: 3px solid #7f5af0;
+            border-radius: 0 10px 10px 0;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            color: #c0b0f8;
+        }
+
+        /* Footer strip */
+        .doc-footer {
+            margin-top: 36px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .doc-footer p {
+            font-size: 0.78rem;
+            color: #60607a;
+            margin-bottom: 0;
+        }
+
+        .doc-footer-links { display: flex; gap: 18px; }
+
+        .doc-footer-links a {
+            font-size: 0.78rem;
+            color: #7f5af0;
+            text-decoration: none;
+        }
+        .doc-footer-links a:hover { text-decoration: underline; }
+
+        /* Responsive */
+        @media (max-width: 560px) {
+            .doc-header, .doc-card { padding: 24px 18px; }
+            .toc ol { grid-template-columns: 1fr; }
+            .doc-footer { flex-direction: column; text-align: center; }
+            .doc-footer-links { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="doc-wrap">
+
+        <a href="signin.html" class="back-link">
+            <span>&#8592;</span> Back to Registration
+        </a>
+
+        <!-- Header -->
+        <div class="doc-header">
+            <div class="doc-header-top">
+                <div class="doc-icon">📋</div>
+                <div>
+                    <h1>Terms &amp; Conditions</h1>
+                    <p class="doc-meta">Last updated: August 17, 2026 &nbsp;·&nbsp; Effective immediately</p>
+                </div>
+            </div>
+            <p class="doc-intro">
+                Please read these Terms &amp; Conditions carefully before registering or using DevRecruit's platform.
+                By submitting your application, you confirm that you have read, understood, and agree to be bound by these terms.
+            </p>
+        </div>
+
+        <!-- Content -->
+        <div class="doc-card">
+
+            <!-- Table of Contents -->
+            <div class="toc">
+                <div class="toc-title">Table of Contents</div>
+                <ol>
+                    <li><a href="#acceptance">Acceptance of Terms</a></li>
+                    <li><a href="#eligibility">Eligibility</a></li>
+                    <li><a href="#account">Account &amp; Registration</a></li>
+                    <li><a href="#conduct">User Conduct</a></li>
+                    <li><a href="#ip">Intellectual Property</a></li>
+                    <li><a href="#data">Your Data</a></li>
+                    <li><a href="#disclaimer">Disclaimers</a></li>
+                    <li><a href="#liability">Limitation of Liability</a></li>
+                    <li><a href="#termination">Termination</a></li>
+                    <li><a href="#changes">Changes to Terms</a></li>
+                    <li><a href="#governing">Governing Law</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ol>
+            </div>
+
+            <!-- 1 -->
+            <div class="doc-section" id="acceptance">
+                <h2><span class="sec-num">1</span> Acceptance of Terms</h2>
+                <p>
+                    By accessing or using the DevRecruit platform ("Service"), creating an account, or submitting an application,
+                    you agree to be bound by these Terms &amp; Conditions and our Privacy Policy. If you do not agree with any
+                    part of these terms, you must not use the Service.
+                </p>
+                <div class="highlight-box">
+                    <p>These terms constitute a legally binding agreement between you and DevRecruit. Your continued use of the platform constitutes ongoing acceptance.</p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="doc-section" id="eligibility">
+                <h2><span class="sec-num">2</span> Eligibility</h2>
+                <p>To use DevRecruit, you must:</p>
+                <ul>
+                    <li>Be at least 16 years of age (or the age of digital consent in your country, whichever is higher)</li>
+                    <li>Have the legal capacity to enter into a binding agreement</li>
+                    <li>Not be prohibited from using the Service under applicable law</li>
+                    <li>Provide accurate and truthful information during registration</li>
+                </ul>
+                <p>
+                    Registering on behalf of an organization means you represent that you have authority to bind that organization to these terms.
+                </p>
+            </div>
+
+            <!-- 3 -->
+            <div class="doc-section" id="account">
+                <h2><span class="sec-num">3</span> Account &amp; Registration</h2>
+                <p>
+                    You are responsible for maintaining the confidentiality of your password and account credentials.
+                    You agree to notify DevRecruit immediately of any unauthorized use of your account.
+                </p>
+                <p>You agree that all information provided during registration is:</p>
+                <ul>
+                    <li>Accurate, current, and complete</li>
+                    <li>Not impersonating any person or entity</li>
+                    <li>Free of false, misleading, or deceptive content</li>
+                </ul>
+                <p>
+                    DevRecruit reserves the right to suspend or terminate accounts that violate these requirements.
+                </p>
+            </div>
+
+            <!-- 4 -->
+            <div class="doc-section" id="conduct">
+                <h2><span class="sec-num">4</span> User Conduct</h2>
+                <p>You agree not to use the Service to:</p>
+                <ul>
+                    <li>Submit false, misleading, or plagiarized application content</li>
+                    <li>Harass, threaten, or harm other users or DevRecruit staff</li>
+                    <li>Attempt to gain unauthorized access to any system or data</li>
+                    <li>Distribute spam, malware, or unsolicited communications</li>
+                    <li>Scrape, harvest, or extract data from the platform without permission</li>
+                    <li>Use the Service for any unlawful or fraudulent purpose</li>
+                </ul>
+            </div>
+
+            <!-- 5 -->
+            <div class="doc-section" id="ip">
+                <h2><span class="sec-num">5</span> Intellectual Property</h2>
+                <p>
+                    All content, branding, design, code, and materials on the DevRecruit platform are the exclusive property of
+                    DevRecruit or its licensors, protected by copyright, trademark, and other applicable laws.
+                </p>
+                <p>
+                    You retain ownership of content you submit (such as your portfolio URL and personal bio). By submitting it,
+                    you grant DevRecruit a non-exclusive, worldwide, royalty-free license to use, store, and display that content
+                    solely for the purpose of operating and improving the Service.
+                </p>
+            </div>
+
+            <!-- 6 -->
+            <div class="doc-section" id="data">
+                <h2><span class="sec-num">6</span> Your Data</h2>
+                <p>
+                    How we collect, use, and protect your personal data is described in our
+                    <a href="privacy.html" style="color:#7f5af0; text-decoration:none; font-weight:600;">Privacy Policy</a>,
+                    which is incorporated into these Terms by reference.
+                </p>
+                <p>
+                    You can request deletion of your data at any time by contacting us at
+                    <a href="mailto:privacy@devrecruit.io" style="color:#7f5af0; text-decoration:none;">privacy@devrecruit.io</a>.
+                </p>
+            </div>
+
+            <!-- 7 -->
+            <div class="doc-section" id="disclaimer">
+                <h2><span class="sec-num">7</span> Disclaimers</h2>
+                <p>
+                    The Service is provided on an "as is" and "as available" basis without warranties of any kind, either
+                    express or implied, including but not limited to fitness for a particular purpose or non-infringement.
+                </p>
+                <p>
+                    DevRecruit does not guarantee that submitting an application will result in employment, an interview,
+                    or any form of engagement. Hiring decisions are made at DevRecruit's sole discretion.
+                </p>
+            </div>
+
+            <!-- 8 -->
+            <div class="doc-section" id="liability">
+                <h2><span class="sec-num">8</span> Limitation of Liability</h2>
+                <p>
+                    To the maximum extent permitted by applicable law, DevRecruit shall not be liable for any indirect,
+                    incidental, special, consequential, or punitive damages arising from your use of, or inability to use,
+                    the Service, even if advised of the possibility of such damages.
+                </p>
+                <div class="highlight-box">
+                    <p>In no event will DevRecruit's total liability to you exceed the amount you paid to use the Service in the twelve months preceding the claim, or $100 USD, whichever is greater.</p>
+                </div>
+            </div>
+
+            <!-- 9 -->
+            <div class="doc-section" id="termination">
+                <h2><span class="sec-num">9</span> Termination</h2>
+                <p>
+                    DevRecruit may suspend or terminate your access to the Service at any time, with or without cause or notice,
+                    including if we reasonably believe you have violated these Terms.
+                </p>
+                <p>
+                    You may delete your account at any time. Termination does not relieve you of obligations incurred
+                    prior to the termination date. Sections 5, 7, 8, and 11 survive termination.
+                </p>
+            </div>
+
+            <!-- 10 -->
+            <div class="doc-section" id="changes">
+                <h2><span class="sec-num">10</span> Changes to Terms</h2>
+                <p>
+                    We may revise these Terms at any time. When we do, we will update the "Last updated" date at the top of this page.
+                    For material changes, we will notify registered users via email. Continued use of the Service after changes
+                    become effective constitutes your acceptance of the revised Terms.
+                </p>
+            </div>
+
+            <!-- 11 -->
+            <div class="doc-section" id="governing">
+                <h2><span class="sec-num">11</span> Governing Law</h2>
+                <p>
+                    These Terms are governed by and construed in accordance with applicable law. Any disputes arising under
+                    these Terms shall be resolved through good-faith negotiation first, then binding arbitration if necessary.
+                    You and DevRecruit waive any right to a jury trial or class-action proceedings.
+                </p>
+            </div>
+
+            <!-- 12 -->
+            <div class="doc-section" id="contact">
+                <h2><span class="sec-num">12</span> Contact Us</h2>
+                <p>If you have questions or concerns about these Terms, please reach out:</p>
+                <ul>
+                    <li>Email: <a href="mailto:legal@devrecruit.io" style="color:#7f5af0; text-decoration:none;">legal@devrecruit.io</a></li>
+                    <li>Response time: within 5 business days</li>
+                </ul>
+            </div>
+
+            <!-- Footer strip -->
+            <div class="doc-footer">
+                <p>&copy; 2026 DevRecruit. All rights reserved.</p>
+                <div class="doc-footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="signin.html">Register</a>
+                    <a href="index.html">Home</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

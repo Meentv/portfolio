@@ -1,0 +1,1406 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Arc headphones",
+      "category": "Tech",
+      "price": 18,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 12,
+      "rating": "4.5"
+    },
+    {
+      "id": 2,
+      "name": "Studio lamp",
+      "category": "Tech",
+      "price": 35,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 19,
+      "rating": "4.6"
+    },
+    {
+      "id": 3,
+      "name": "Everyday tote",
+      "category": "Tech",
+      "price": 52,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 26,
+      "rating": "4.7"
+    },
+    {
+      "id": 4,
+      "name": "Cloud bottle",
+      "category": "Tech",
+      "price": 69,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 33,
+      "rating": "4.8"
+    },
+    {
+      "id": 5,
+      "name": "Orbit speaker",
+      "category": "Tech",
+      "price": 86,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 40,
+      "rating": "4.9"
+    },
+    {
+      "id": 6,
+      "name": "Soft knit throw",
+      "category": "Tech",
+      "price": 103,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 47,
+      "rating": "5.0"
+    },
+    {
+      "id": 7,
+      "name": "Form desk tray",
+      "category": "Tech",
+      "price": 120,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 16,
+      "rating": "4.5"
+    },
+    {
+      "id": 8,
+      "name": "Ridge sunglasses",
+      "category": "Tech",
+      "price": 137,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 23,
+      "rating": "4.6"
+    },
+    {
+      "id": 9,
+      "name": "Daily journal",
+      "category": "Tech",
+      "price": 154,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 30,
+      "rating": "4.7"
+    },
+    {
+      "id": 10,
+      "name": "Breeze diffuser",
+      "category": "Tech",
+      "price": 171,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 37,
+      "rating": "4.8"
+    },
+    {
+      "id": 11,
+      "name": "Tempo watch",
+      "category": "Tech",
+      "price": 188,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 44,
+      "rating": "4.9"
+    },
+    {
+      "id": 12,
+      "name": "Halo planter",
+      "category": "Tech",
+      "price": 25,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 13,
+      "rating": "5.0"
+    },
+    {
+      "id": 13,
+      "name": "Sculpt mug",
+      "category": "Tech",
+      "price": 42,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 20,
+      "rating": "4.5"
+    },
+    {
+      "id": 14,
+      "name": "Trail pack",
+      "category": "Tech",
+      "price": 59,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "NEW",
+      "stock": 27,
+      "rating": "4.6"
+    },
+    {
+      "id": 15,
+      "name": "Pebble charger",
+      "category": "Tech",
+      "price": 76,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 34,
+      "rating": "4.7"
+    },
+    {
+      "id": 16,
+      "name": "Aura candle",
+      "category": "Tech",
+      "price": 93,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 41,
+      "rating": "4.8"
+    },
+    {
+      "id": 17,
+      "name": "Studio stool",
+      "category": "Tech",
+      "price": 110,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 48,
+      "rating": "4.9"
+    },
+    {
+      "id": 18,
+      "name": "Ripple glass set",
+      "category": "Tech",
+      "price": 127,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 17,
+      "rating": "5.0"
+    },
+    {
+      "id": 19,
+      "name": "Lumen mirror",
+      "category": "Tech",
+      "price": 144,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 24,
+      "rating": "4.5"
+    },
+    {
+      "id": 20,
+      "name": "Weekend cap",
+      "category": "Tech",
+      "price": 161,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 31,
+      "rating": "4.6"
+    },
+    {
+      "id": 21,
+      "name": "Arc headphones 2",
+      "category": "Home",
+      "price": 178,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 38,
+      "rating": "4.7"
+    },
+    {
+      "id": 22,
+      "name": "Studio lamp 2",
+      "category": "Home",
+      "price": 195,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 45,
+      "rating": "4.8"
+    },
+    {
+      "id": 23,
+      "name": "Everyday tote 2",
+      "category": "Home",
+      "price": 32,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 14,
+      "rating": "4.9"
+    },
+    {
+      "id": 24,
+      "name": "Cloud bottle 2",
+      "category": "Home",
+      "price": 49,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 21,
+      "rating": "5.0"
+    },
+    {
+      "id": 25,
+      "name": "Orbit speaker 2",
+      "category": "Home",
+      "price": 66,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 28,
+      "rating": "4.5"
+    },
+    {
+      "id": 26,
+      "name": "Soft knit throw 2",
+      "category": "Home",
+      "price": 83,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 35,
+      "rating": "4.6"
+    },
+    {
+      "id": 27,
+      "name": "Form desk tray 2",
+      "category": "Home",
+      "price": 100,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "NEW",
+      "stock": 42,
+      "rating": "4.7"
+    },
+    {
+      "id": 28,
+      "name": "Ridge sunglasses 2",
+      "category": "Home",
+      "price": 117,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 49,
+      "rating": "4.8"
+    },
+    {
+      "id": 29,
+      "name": "Daily journal 2",
+      "category": "Home",
+      "price": 134,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 18,
+      "rating": "4.9"
+    },
+    {
+      "id": 30,
+      "name": "Breeze diffuser 2",
+      "category": "Home",
+      "price": 151,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 25,
+      "rating": "5.0"
+    },
+    {
+      "id": 31,
+      "name": "Tempo watch 2",
+      "category": "Home",
+      "price": 168,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 32,
+      "rating": "4.5"
+    },
+    {
+      "id": 32,
+      "name": "Halo planter 2",
+      "category": "Home",
+      "price": 185,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 39,
+      "rating": "4.6"
+    },
+    {
+      "id": 33,
+      "name": "Sculpt mug 2",
+      "category": "Home",
+      "price": 22,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 46,
+      "rating": "4.7"
+    },
+    {
+      "id": 34,
+      "name": "Trail pack 2",
+      "category": "Home",
+      "price": 39,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 15,
+      "rating": "4.8"
+    },
+    {
+      "id": 35,
+      "name": "Pebble charger 2",
+      "category": "Home",
+      "price": 56,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 22,
+      "rating": "4.9"
+    },
+    {
+      "id": 36,
+      "name": "Aura candle 2",
+      "category": "Home",
+      "price": 73,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 29,
+      "rating": "5.0"
+    },
+    {
+      "id": 37,
+      "name": "Studio stool 2",
+      "category": "Home",
+      "price": 90,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 36,
+      "rating": "4.5"
+    },
+    {
+      "id": 38,
+      "name": "Ripple glass set 2",
+      "category": "Home",
+      "price": 107,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 43,
+      "rating": "4.6"
+    },
+    {
+      "id": 39,
+      "name": "Lumen mirror 2",
+      "category": "Home",
+      "price": 124,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 12,
+      "rating": "4.7"
+    },
+    {
+      "id": 40,
+      "name": "Weekend cap 2",
+      "category": "Home",
+      "price": 141,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "NEW",
+      "stock": 19,
+      "rating": "4.8"
+    },
+    {
+      "id": 41,
+      "name": "Arc headphones 3",
+      "category": "Style",
+      "price": 158,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 26,
+      "rating": "4.9"
+    },
+    {
+      "id": 42,
+      "name": "Studio lamp 3",
+      "category": "Style",
+      "price": 175,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 33,
+      "rating": "5.0"
+    },
+    {
+      "id": 43,
+      "name": "Everyday tote 3",
+      "category": "Style",
+      "price": 192,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 40,
+      "rating": "4.5"
+    },
+    {
+      "id": 44,
+      "name": "Cloud bottle 3",
+      "category": "Style",
+      "price": 29,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 47,
+      "rating": "4.6"
+    },
+    {
+      "id": 45,
+      "name": "Orbit speaker 3",
+      "category": "Style",
+      "price": 46,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 16,
+      "rating": "4.7"
+    },
+    {
+      "id": 46,
+      "name": "Soft knit throw 3",
+      "category": "Style",
+      "price": 63,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 23,
+      "rating": "4.8"
+    },
+    {
+      "id": 47,
+      "name": "Form desk tray 3",
+      "category": "Style",
+      "price": 80,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 30,
+      "rating": "4.9"
+    },
+    {
+      "id": 48,
+      "name": "Ridge sunglasses 3",
+      "category": "Style",
+      "price": 97,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 37,
+      "rating": "5.0"
+    },
+    {
+      "id": 49,
+      "name": "Daily journal 3",
+      "category": "Style",
+      "price": 114,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 44,
+      "rating": "4.5"
+    },
+    {
+      "id": 50,
+      "name": "Breeze diffuser 3",
+      "category": "Style",
+      "price": 131,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 13,
+      "rating": "4.6"
+    },
+    {
+      "id": 51,
+      "name": "Tempo watch 3",
+      "category": "Style",
+      "price": 148,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 20,
+      "rating": "4.7"
+    },
+    {
+      "id": 52,
+      "name": "Halo planter 3",
+      "category": "Style",
+      "price": 165,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 27,
+      "rating": "4.8"
+    },
+    {
+      "id": 53,
+      "name": "Sculpt mug 3",
+      "category": "Style",
+      "price": 182,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "NEW",
+      "stock": 34,
+      "rating": "4.9"
+    },
+    {
+      "id": 54,
+      "name": "Trail pack 3",
+      "category": "Style",
+      "price": 19,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 41,
+      "rating": "5.0"
+    },
+    {
+      "id": 55,
+      "name": "Pebble charger 3",
+      "category": "Style",
+      "price": 36,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 48,
+      "rating": "4.5"
+    },
+    {
+      "id": 56,
+      "name": "Aura candle 3",
+      "category": "Style",
+      "price": 53,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 17,
+      "rating": "4.6"
+    },
+    {
+      "id": 57,
+      "name": "Studio stool 3",
+      "category": "Style",
+      "price": 70,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 24,
+      "rating": "4.7"
+    },
+    {
+      "id": 58,
+      "name": "Ripple glass set 3",
+      "category": "Style",
+      "price": 87,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 31,
+      "rating": "4.8"
+    },
+    {
+      "id": 59,
+      "name": "Lumen mirror 3",
+      "category": "Style",
+      "price": 104,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 38,
+      "rating": "4.9"
+    },
+    {
+      "id": 60,
+      "name": "Weekend cap 3",
+      "category": "Style",
+      "price": 121,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 45,
+      "rating": "5.0"
+    },
+    {
+      "id": 61,
+      "name": "Arc headphones 4",
+      "category": "Wellness",
+      "price": 138,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 14,
+      "rating": "4.5"
+    },
+    {
+      "id": 62,
+      "name": "Studio lamp 4",
+      "category": "Wellness",
+      "price": 155,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 21,
+      "rating": "4.6"
+    },
+    {
+      "id": 63,
+      "name": "Everyday tote 4",
+      "category": "Wellness",
+      "price": 172,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 28,
+      "rating": "4.7"
+    },
+    {
+      "id": 64,
+      "name": "Cloud bottle 4",
+      "category": "Wellness",
+      "price": 189,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 35,
+      "rating": "4.8"
+    },
+    {
+      "id": 65,
+      "name": "Orbit speaker 4",
+      "category": "Wellness",
+      "price": 26,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 42,
+      "rating": "4.9"
+    },
+    {
+      "id": 66,
+      "name": "Soft knit throw 4",
+      "category": "Wellness",
+      "price": 43,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "NEW",
+      "stock": 49,
+      "rating": "5.0"
+    },
+    {
+      "id": 67,
+      "name": "Form desk tray 4",
+      "category": "Wellness",
+      "price": 60,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 18,
+      "rating": "4.5"
+    },
+    {
+      "id": 68,
+      "name": "Ridge sunglasses 4",
+      "category": "Wellness",
+      "price": 77,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 25,
+      "rating": "4.6"
+    },
+    {
+      "id": 69,
+      "name": "Daily journal 4",
+      "category": "Wellness",
+      "price": 94,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 32,
+      "rating": "4.7"
+    },
+    {
+      "id": 70,
+      "name": "Breeze diffuser 4",
+      "category": "Wellness",
+      "price": 111,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 39,
+      "rating": "4.8"
+    },
+    {
+      "id": 71,
+      "name": "Tempo watch 4",
+      "category": "Wellness",
+      "price": 128,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 46,
+      "rating": "4.9"
+    },
+    {
+      "id": 72,
+      "name": "Halo planter 4",
+      "category": "Wellness",
+      "price": 145,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 15,
+      "rating": "5.0"
+    },
+    {
+      "id": 73,
+      "name": "Sculpt mug 4",
+      "category": "Wellness",
+      "price": 162,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 22,
+      "rating": "4.5"
+    },
+    {
+      "id": 74,
+      "name": "Trail pack 4",
+      "category": "Wellness",
+      "price": 179,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 29,
+      "rating": "4.6"
+    },
+    {
+      "id": 75,
+      "name": "Pebble charger 4",
+      "category": "Wellness",
+      "price": 196,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 36,
+      "rating": "4.7"
+    },
+    {
+      "id": 76,
+      "name": "Aura candle 4",
+      "category": "Wellness",
+      "price": 33,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 43,
+      "rating": "4.8"
+    },
+    {
+      "id": 77,
+      "name": "Studio stool 4",
+      "category": "Wellness",
+      "price": 50,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 12,
+      "rating": "4.9"
+    },
+    {
+      "id": 78,
+      "name": "Ripple glass set 4",
+      "category": "Wellness",
+      "price": 67,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 19,
+      "rating": "5.0"
+    },
+    {
+      "id": 79,
+      "name": "Lumen mirror 4",
+      "category": "Wellness",
+      "price": 84,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "NEW",
+      "stock": 26,
+      "rating": "4.5"
+    },
+    {
+      "id": 80,
+      "name": "Weekend cap 4",
+      "category": "Wellness",
+      "price": 101,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 33,
+      "rating": "4.6"
+    },
+    {
+      "id": 81,
+      "name": "Arc headphones 5",
+      "category": "Outdoors",
+      "price": 118,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 40,
+      "rating": "4.7"
+    },
+    {
+      "id": 82,
+      "name": "Studio lamp 5",
+      "category": "Outdoors",
+      "price": 135,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 47,
+      "rating": "4.8"
+    },
+    {
+      "id": 83,
+      "name": "Everyday tote 5",
+      "category": "Outdoors",
+      "price": 152,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 16,
+      "rating": "4.9"
+    },
+    {
+      "id": 84,
+      "name": "Cloud bottle 5",
+      "category": "Outdoors",
+      "price": 169,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 23,
+      "rating": "5.0"
+    },
+    {
+      "id": 85,
+      "name": "Orbit speaker 5",
+      "category": "Outdoors",
+      "price": 186,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 30,
+      "rating": "4.5"
+    },
+    {
+      "id": 86,
+      "name": "Soft knit throw 5",
+      "category": "Outdoors",
+      "price": 23,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 37,
+      "rating": "4.6"
+    },
+    {
+      "id": 87,
+      "name": "Form desk tray 5",
+      "category": "Outdoors",
+      "price": 40,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 44,
+      "rating": "4.7"
+    },
+    {
+      "id": 88,
+      "name": "Ridge sunglasses 5",
+      "category": "Outdoors",
+      "price": 57,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 13,
+      "rating": "4.8"
+    },
+    {
+      "id": 89,
+      "name": "Daily journal 5",
+      "category": "Outdoors",
+      "price": 74,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 20,
+      "rating": "4.9"
+    },
+    {
+      "id": 90,
+      "name": "Breeze diffuser 5",
+      "category": "Outdoors",
+      "price": 91,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 27,
+      "rating": "5.0"
+    },
+    {
+      "id": 91,
+      "name": "Tempo watch 5",
+      "category": "Outdoors",
+      "price": 108,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 34,
+      "rating": "4.5"
+    },
+    {
+      "id": 92,
+      "name": "Halo planter 5",
+      "category": "Outdoors",
+      "price": 125,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "NEW",
+      "stock": 41,
+      "rating": "4.6"
+    },
+    {
+      "id": 93,
+      "name": "Sculpt mug 5",
+      "category": "Outdoors",
+      "price": 142,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 48,
+      "rating": "4.7"
+    },
+    {
+      "id": 94,
+      "name": "Trail pack 5",
+      "category": "Outdoors",
+      "price": 159,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "",
+      "stock": 17,
+      "rating": "4.8"
+    },
+    {
+      "id": 95,
+      "name": "Pebble charger 5",
+      "category": "Outdoors",
+      "price": 176,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#f5d99a",
+        "#b57b26"
+      ],
+      "badge": "",
+      "stock": 24,
+      "rating": "4.9"
+    },
+    {
+      "id": 96,
+      "name": "Aura candle 5",
+      "category": "Outdoors",
+      "price": 193,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b5d9dc",
+        "#49838c"
+      ],
+      "badge": "",
+      "stock": 31,
+      "rating": "5.0"
+    },
+    {
+      "id": 97,
+      "name": "Studio stool 5",
+      "category": "Outdoors",
+      "price": 30,
+      "description": "Thoughtful design, made for everyday rituals.",
+      "color": [
+        "#f4b9a7",
+        "#b85034"
+      ],
+      "badge": "",
+      "stock": 38,
+      "rating": "4.5"
+    },
+    {
+      "id": 98,
+      "name": "Ripple glass set 5",
+      "category": "Outdoors",
+      "price": 47,
+      "description": "A little upgrade to your daily routine.",
+      "color": [
+        "#b8c8ee",
+        "#4d67b1"
+      ],
+      "badge": "",
+      "stock": 45,
+      "rating": "4.6"
+    },
+    {
+      "id": 99,
+      "name": "Lumen mirror 5",
+      "category": "Outdoors",
+      "price": 64,
+      "description": "Beautifully made. Better by design.",
+      "color": [
+        "#d4b5e9",
+        "#8054a7"
+      ],
+      "badge": "",
+      "stock": 14,
+      "rating": "4.7"
+    },
+    {
+      "id": 100,
+      "name": "Weekend cap 5",
+      "category": "Outdoors",
+      "price": 81,
+      "description": "Modern essentials with a softer edge.",
+      "color": [
+        "#b9d8c2",
+        "#4f8b6a"
+      ],
+      "badge": "BESTSELLER",
+      "stock": 21,
+      "rating": "4.8"
+    }
+  ],
+  "carts": {},
+  "orders": []
+}

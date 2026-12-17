@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesign.css">
+    <title>Privacy Policy — DevRecruit</title>
+    <style>
+        body {
+            align-items: flex-start;
+            padding: 40px 16px 60px;
+        }
+
+        .doc-wrap {
+            width: 100%;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* Back link */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #7f5af0;
+            text-decoration: none;
+            margin-bottom: 28px;
+            transition: opacity 0.2s;
+        }
+        .back-link:hover { opacity: 0.75; }
+        .back-link span { font-size: 1.1rem; }
+
+        /* Page header */
+        .doc-header {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 36px 36px 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        .doc-header-top {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .doc-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #2cb67d, #7f5af0);
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .doc-header h1 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #2cb67d, #7f5af0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 4px;
+        }
+
+        .doc-meta {
+            font-size: 0.8rem;
+            color: #7070a0;
+        }
+
+        .doc-intro {
+            font-size: 0.92rem;
+            color: #a0a0c0;
+            line-height: 1.75;
+        }
+
+        /* Content card */
+        .doc-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 36px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        /* TOC */
+        .toc {
+            background: rgba(44,182,125,0.08);
+            border: 1px solid rgba(44,182,125,0.2);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 36px;
+        }
+
+        .toc-title {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #2cb67d;
+            margin-bottom: 12px;
+        }
+
+        .toc ol {
+            padding-left: 18px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 24px;
+        }
+
+        .toc ol li a {
+            font-size: 0.82rem;
+            color: #a0a0c0;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .toc ol li a:hover { color: #2cb67d; }
+
+        /* Sections */
+        .doc-section {
+            margin-bottom: 36px;
+            scroll-margin-top: 24px;
+        }
+
+        .doc-section h2 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #e0e0f0;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(44,182,125,0.25);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .doc-section h2 .sec-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #2cb67d, #7f5af0);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #fff;
+            flex-shrink: 0;
+        }
+
+        .doc-section p {
+            font-size: 0.88rem;
+            color: #a0a0c0;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .doc-section ul {
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        .doc-section ul li {
+            font-size: 0.88rem;
+            color: #a0a0c0;
+            line-height: 1.8;
+            margin-bottom: 4px;
+        }
+
+        .doc-section ul li::marker { color: #2cb67d; }
+
+        .highlight-box {
+            background: rgba(44,182,125,0.08);
+            border-left: 3px solid #2cb67d;
+            border-radius: 0 10px 10px 0;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            color: #80e8c0;
+        }
+
+        /* Data table */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.84rem;
+        }
+
+        .data-table th {
+            text-align: left;
+            padding: 10px 14px;
+            background: rgba(44,182,125,0.12);
+            color: #2cb67d;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .data-table th:first-child { border-radius: 8px 0 0 8px; }
+        .data-table th:last-child  { border-radius: 0 8px 8px 0; }
+
+        .data-table td {
+            padding: 10px 14px;
+            color: #a0a0c0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            vertical-align: top;
+        }
+
+        .data-table tr:last-child td { border-bottom: none; }
+
+        /* Rights grid */
+        .rights-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 14px 0;
+        }
+
+        .right-item {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+        .right-item strong {
+            display: block;
+            font-size: 0.82rem;
+            color: #e0e0f0;
+            margin-bottom: 4px;
+        }
+
+        .right-item span {
+            font-size: 0.78rem;
+            color: #7070a0;
+            line-height: 1.6;
+        }
+
+        /* Footer strip */
+        .doc-footer {
+            margin-top: 36px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .doc-footer p {
+            font-size: 0.78rem;
+            color: #60607a;
+            margin-bottom: 0;
+        }
+
+        .doc-footer-links { display: flex; gap: 18px; }
+
+        .doc-footer-links a {
+            font-size: 0.78rem;
+            color: #2cb67d;
+            text-decoration: none;
+        }
+        .doc-footer-links a:hover { text-decoration: underline; }
+
+        /* Responsive */
+        @media (max-width: 560px) {
+            .doc-header, .doc-card { padding: 24px 18px; }
+            .toc ol { grid-template-columns: 1fr; }
+            .rights-grid { grid-template-columns: 1fr; }
+            .doc-footer { flex-direction: column; text-align: center; }
+            .doc-footer-links { justify-content: center; }
+            .data-table { font-size: 0.78rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="doc-wrap">
+
+        <a href="signin.html" class="back-link">
+            <span>&#8592;</span> Back to Registration
+        </a>
+
+        <!-- Header -->
+        <div class="doc-header">
+            <div class="doc-header-top">
+                <div class="doc-icon">🔒</div>
+                <div>
+                    <h1>Privacy Policy</h1>
+                    <p class="doc-meta">Last updated: August 17, 2026 &nbsp;·&nbsp; Effective immediately</p>
+                </div>
+            </div>
+            <p class="doc-intro">
+                Your privacy matters to us. This Privacy Policy explains what personal data DevRecruit collects,
+                why we collect it, how we use it, and the rights you have over your information.
+                We are committed to being transparent and giving you control.
+            </p>
+        </div>
+
+        <!-- Content -->
+        <div class="doc-card">
+
+            <!-- Table of Contents -->
+            <div class="toc">
+                <div class="toc-title">Table of Contents</div>
+                <ol>
+                    <li><a href="#who">Who We Are</a></li>
+                    <li><a href="#collect">Data We Collect</a></li>
+                    <li><a href="#how">How We Use Your Data</a></li>
+                    <li><a href="#legal">Legal Basis</a></li>
+                    <li><a href="#sharing">Data Sharing</a></li>
+                    <li><a href="#retention">Data Retention</a></li>
+                    <li><a href="#security">Security</a></li>
+                    <li><a href="#rights">Your Rights</a></li>
+                    <li><a href="#cookies">Cookies</a></li>
+                    <li><a href="#children">Children's Privacy</a></li>
+                    <li><a href="#changes">Policy Changes</a></li>
+                    <li><a href="#contact">Contact &amp; DPO</a></li>
+                </ol>
+            </div>
+
+            <!-- 1 -->
+            <div class="doc-section" id="who">
+                <h2><span class="sec-num">1</span> Who We Are</h2>
+                <p>
+                    DevRecruit ("we", "us", or "our") operates the developer recruitment platform at devrecruit.io.
+                    We act as the data controller for personal information collected through this platform.
+                    For data-related enquiries, contact us at
+                    <a href="mailto:privacy@devrecruit.io" style="color:#2cb67d; text-decoration:none;">privacy@devrecruit.io</a>.
+                </p>
+            </div>
+
+            <!-- 2 -->
+            <div class="doc-section" id="collect">
+                <h2><span class="sec-num">2</span> Data We Collect</h2>
+                <p>We collect the following categories of personal data:</p>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Examples</th>
+                            <th>Source</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Identity</td>
+                            <td>First name, last name, date of birth, gender</td>
+                            <td>You (registration form)</td>
+                        </tr>
+                        <tr>
+                            <td>Contact</td>
+                            <td>Email address, phone number</td>
+                            <td>You (registration form)</td>
+                        </tr>
+                        <tr>
+                            <td>Professional</td>
+                            <td>Role applied for, experience level, skills, portfolio URL, bio</td>
+                            <td>You (registration form)</td>
+                        </tr>
+                        <tr>
+                            <td>Account security</td>
+                            <td>Hashed password</td>
+                            <td>You (registration form)</td>
+                        </tr>
+                        <tr>
+                            <td>Technical</td>
+                            <td>IP address, browser type, device info, page interactions</td>
+                            <td>Automatically via cookies/logs</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>We do not collect sensitive personal data such as race, religion, or financial account numbers.</p>
+            </div>
+
+            <!-- 3 -->
+            <div class="doc-section" id="how">
+                <h2><span class="sec-num">3</span> How We Use Your Data</h2>
+                <p>We use your personal data for the following purposes:</p>
+                <ul>
+                    <li>Processing and evaluating your job application</li>
+                    <li>Communicating with you about your application status</li>
+                    <li>Matching your profile with relevant open roles</li>
+                    <li>Maintaining and improving the platform</li>
+                    <li>Complying with legal obligations</li>
+                    <li>Detecting and preventing fraud or abuse</li>
+                    <li>Sending you relevant updates (you can opt out at any time)</li>
+                </ul>
+                <div class="highlight-box">
+                    <p>We never sell your personal data to third parties. Period.</p>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="doc-section" id="legal">
+                <h2><span class="sec-num">4</span> Legal Basis for Processing</h2>
+                <p>We process your data under the following legal bases:</p>
+                <ul>
+                    <li><strong style="color:#e0e0f0;">Contract performance</strong> — processing your application and managing your account</li>
+                    <li><strong style="color:#e0e0f0;">Consent</strong> — where you have explicitly agreed (e.g., marketing emails)</li>
+                    <li><strong style="color:#e0e0f0;">Legitimate interests</strong> — platform security, fraud prevention, and service improvements</li>
+                    <li><strong style="color:#e0e0f0;">Legal obligation</strong> — compliance with applicable laws and regulations</li>
+                </ul>
+            </div>
+
+            <!-- 5 -->
+            <div class="doc-section" id="sharing">
+                <h2><span class="sec-num">5</span> Data Sharing</h2>
+                <p>We may share your data with:</p>
+                <ul>
+                    <li><strong style="color:#e0e0f0;">Hiring teams at DevRecruit</strong> — to evaluate your application</li>
+                    <li><strong style="color:#e0e0f0;">Trusted service providers</strong> — cloud hosting, email delivery, analytics (under strict data processing agreements)</li>
+                    <li><strong style="color:#e0e0f0;">Legal authorities</strong> — only when required by law or to protect rights and safety</li>
+                </ul>
+                <p>
+                    All third-party service providers are contractually bound to handle your data securely and only
+                    for the specific purposes we authorize.
+                </p>
+            </div>
+
+            <!-- 6 -->
+            <div class="doc-section" id="retention">
+                <h2><span class="sec-num">6</span> Data Retention</h2>
+                <p>We retain your data for as long as necessary to fulfill the purposes described in this policy:</p>
+                <ul>
+                    <li>Active application data: for the duration of the hiring process plus 12 months</li>
+                    <li>Account data: while your account is active and for 2 years after deletion (for legal compliance)</li>
+                    <li>Technical/log data: up to 90 days</li>
+                </ul>
+                <p>
+                    After these periods, data is securely deleted or anonymized. You may request earlier deletion
+                    at any time (see Your Rights below).
+                </p>
+            </div>
+
+            <!-- 7 -->
+            <div class="doc-section" id="security">
+                <h2><span class="sec-num">7</span> Security</h2>
+                <p>
+                    We implement industry-standard technical and organizational measures to protect your data, including:
+                </p>
+                <ul>
+                    <li>Encryption in transit (TLS 1.2+) and at rest (AES-256)</li>
+                    <li>Passwords stored as salted hashes — never in plain text</li>
+                    <li>Regular security audits and vulnerability assessments</li>
+                    <li>Strict access controls — only authorized personnel can access personal data</li>
+                </ul>
+                <div class="highlight-box">
+                    <p>Despite our best efforts, no method of transmission over the internet is 100% secure. We will notify you promptly if a breach affects your data.</p>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="doc-section" id="rights">
+                <h2><span class="sec-num">8</span> Your Rights</h2>
+                <p>
+                    Depending on your location, you may have the following rights regarding your personal data:
+                </p>
+                <div class="rights-grid">
+                    <div class="right-item">
+                        <strong>Access</strong>
+                        <span>Request a copy of the personal data we hold about you.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Rectification</strong>
+                        <span>Ask us to correct inaccurate or incomplete data.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Erasure</strong>
+                        <span>Request deletion of your data ("right to be forgotten").</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Portability</strong>
+                        <span>Receive your data in a structured, machine-readable format.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Restriction</strong>
+                        <span>Ask us to limit how we process your data in certain situations.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Objection</strong>
+                        <span>Object to processing based on legitimate interests or for marketing.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Withdraw Consent</strong>
+                        <span>Withdraw consent at any time without affecting prior processing.</span>
+                    </div>
+                    <div class="right-item">
+                        <strong>Lodge a Complaint</strong>
+                        <span>Contact your local data protection authority if you feel your rights are violated.</span>
+                    </div>
+                </div>
+                <p style="margin-top:14px;">
+                    To exercise any of these rights, email us at
+                    <a href="mailto:privacy@devrecruit.io" style="color:#2cb67d; text-decoration:none;">privacy@devrecruit.io</a>.
+                    We will respond within 30 days.
+                </p>
+            </div>
+
+            <!-- 9 -->
+            <div class="doc-section" id="cookies">
+                <h2><span class="sec-num">9</span> Cookies</h2>
+                <p>We use the following types of cookies:</p>
+                <ul>
+                    <li><strong style="color:#e0e0f0;">Essential cookies</strong> — required for the platform to function (session management, security)</li>
+                    <li><strong style="color:#e0e0f0;">Analytics cookies</strong> — help us understand how users interact with the platform (anonymized)</li>
+                    <li><strong style="color:#e0e0f0;">Preference cookies</strong> — remember your settings and choices</li>
+                </ul>
+                <p>
+                    You can control non-essential cookies through your browser settings at any time. Disabling cookies
+                    may affect some platform features.
+                </p>
+            </div>
+
+            <!-- 10 -->
+            <div class="doc-section" id="children">
+                <h2><span class="sec-num">10</span> Children's Privacy</h2>
+                <p>
+                    DevRecruit is not directed at children under 16 years of age. We do not knowingly collect personal
+                    data from anyone under 16. If we learn that we have collected data from a child without verified
+                    parental consent, we will delete it promptly.
+                </p>
+                <p>
+                    If you believe a minor has provided us with personal information, please contact us at
+                    <a href="mailto:privacy@devrecruit.io" style="color:#2cb67d; text-decoration:none;">privacy@devrecruit.io</a>.
+                </p>
+            </div>
+
+            <!-- 11 -->
+            <div class="doc-section" id="changes">
+                <h2><span class="sec-num">11</span> Policy Changes</h2>
+                <p>
+                    We may update this Privacy Policy from time to time. The updated version will be indicated by a
+                    revised "Last updated" date at the top. For significant changes, we will notify registered users
+                    via email at least 14 days before the change takes effect.
+                </p>
+                <p>
+                    We encourage you to review this policy periodically to stay informed about how we protect your information.
+                </p>
+            </div>
+
+            <!-- 12 -->
+            <div class="doc-section" id="contact">
+                <h2><span class="sec-num">12</span> Contact &amp; DPO</h2>
+                <p>For any privacy-related questions, requests, or concerns, please contact our Data Protection Officer:</p>
+                <ul>
+                    <li>Email: <a href="mailto:privacy@devrecruit.io" style="color:#2cb67d; text-decoration:none;">privacy@devrecruit.io</a></li>
+                    <li>Response time: within 5 business days (rights requests: 30 days)</li>
+                </ul>
+            </div>
+
+            <!-- Footer strip -->
+            <div class="doc-footer">
+                <p>&copy; 2026 DevRecruit. All rights reserved.</p>
+                <div class="doc-footer-links">
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="signin.html">Register</a>
+                    <a href="index.html">Home</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #090A0F;
+    --surface-charcoal: #10121B;
+    --surface-glass: rgba(16, 18, 27, 0.86);
+    --accent-violet: #7770E8;
+    --accent-ice: #A7DDE1;
+    --ink-white: #E8E7E2;
+    --ink-muted: #9D9DA6;
+    --hairline: rgba(232, 231, 226, 0.11);
+  }
+
+  html {
+    background-color: #090A0F;
+    color: #E8E7E2;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #090A0F;
+    color: #E8E7E2;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgba(119, 112, 232, 0.35);
+    color: #E8E7E2;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smoked glass surface without backdrop-filter over WebGL to avoid software-GL stalls */
+.smoked-surface {
+  background: linear-gradient(155deg, rgba(18, 20, 31, 0.92), rgba(9, 10, 15, 0.88));
+  border: 1px solid rgba(232, 231, 226, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.brushed-panel {
+  background: linear-gradient(135deg, rgba(22, 24, 36, 0.9), rgba(11, 12, 19, 0.94));
+  border: 1px solid rgba(232, 231, 226, 0.1);
+}
+
+.hairline-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(232, 231, 226, 0), rgba(232, 231, 226, 0.16), rgba(232, 231, 226, 0));
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle architectural grid background for WebGL fallback & modal surfaces */
+.architectural-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(167, 221, 225, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(119, 112, 232, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2px solid #A7DDE1;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="LumaCalc — a beautiful keyboard-friendly calculator with history and memory."
+    />
+    <meta[name="theme-color]" content="#f7f9fc" />
+    <title>LumaCalc — Smart Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+    <div class="grain"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="LumaCalc home"
+        ><span class="brand-symbol">+</span
+        ><span>Luma<span>Calc</span></span></a
+      >
+      <div class="top-actions">
+        <span class="keyboard-hint"><kbd>⌘</kbd><kbd>K</kbd> shortcuts</span
+        ><button
+          class="icon-button"
+          id="shortcutButton"
+          aria-label="Show keyboard shortcuts"
+        >
+          ⌨
+        </button>
+      </div>
+    </header>
+
+    <main class="app-shell" id="top">
+      <section class="intro">
+        <div class="eyebrow">
+          <span class="live-dot"></span> instant calculation
+        </div>
+        <h1>Numbers,<br /><em>made lighter.</em></h1>
+        <p>
+          A calm little calculator for quick answers, deep work, and everything
+          in between.
+        </p>
+        <div class="intro-stats">
+          <span><b>⌨</b> keyboard ready</span
+          ><span><b>↺</b> history built in</span
+          ><span><b>✦</b> zero clutter</span>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Calculator workspace">
+        <aside
+          class="history-panel"
+          id="historyPanel"
+          aria-label="Calculation history"
+        >
+          <div class="history-head">
+            <div>
+              <span class="eyebrow">your trail</span>
+              <h2>History</h2>
+            </div>
+            <button class="text-button" id="clearHistory">Clear all</button>
+          </div>
+          <div class="history-list" id="historyList">
+            <div class="empty-history">
+              <span>⌁</span>
+              <p>Your calculations<br />will appear here.</p>
+            </div>
+          </div>
+          <div class="history-foot">
+            <span><i class="green-dot"></i> saved locally</span
+            ><button class="text-button" id="exportHistory">Export</button>
+          </div>
+        </aside>
+
+        <section class="calculator-card" aria-label="Calculator">
+          <div class="calc-topbar">
+            <div class="device-lights"><i></i><i></i><i></i></div>
+            <span class="calc-label mono">LUMA / 01</span
+            ><button
+              class="calc-menu"
+              id="calcMenu"
+              aria-label="Toggle history"
+            >
+              •••
+            </button>
+          </div>
+          <div class="display-wrap">
+            <div class="expression mono" id="expression" aria-live="polite">
+              0
+            </div>
+            <div class="result" id="result" aria-live="polite">0</div>
+            <button
+              class="copy-result"
+              id="copyResult"
+              aria-label="Copy result"
+            >
+              ⧉
+            </button>
+          </div>
+          <div class="memory-row">
+            <button data-memory="mc">MC</button
+            ><button data-memory="mr">MR</button
+            ><button data-memory="mplus">M+</button
+            ><button data-memory="mminus">M−</button
+            ><span class="memory-status" id="memoryStatus">memory empty</span>
+          </div>
+          <div class="keypad" id="keypad">
+            <button class="key utility" data-action="clear">AC</button
+            ><button class="key utility" data-action="backspace">⌫</button
+            ><button class="key utility" data-action="percent">%</button
+            ><button class="key operator" data-value="÷">÷</button>
+            <button class="key" data-value="7">7</button
+            ><button class="key" data-value="8">8</button
+            ><button class="key" data-value="9">9</button
+            ><button class="key operator" data-value="×">×</button>
+            <button class="key" data-value="4">4</button
+            ><button class="key" data-value="5">5</button
+            ><button class="key" data-value="6">6</button
+            ><button class="key operator" data-value="−">−</button>
+            <button class="key" data-value="1">1</button
+            ><button class="key" data-value="2">2</button
+            ><button class="key" data-value="3">3</button
+            ><button class="key operator" data-value="+">+</button>
+            <button class="key secondary" data-action="sign">+/−</button
+            ><button class="key" data-value="0">0</button
+            ><button class="key" data-value=".">.</button
+            ><button class="key equals" data-action="equals">=</button>
+          </div>
+          <div class="calc-footer">
+            <span>Press <kbd>Enter</kbd> to calculate</span
+            ><span><i class="green-dot"></i> ready</span>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div class="shortcuts-modal" id="shortcutsModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-shortcuts></div>
+      <div
+        class="shortcuts-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="shortcutTitle"
+      >
+        <button
+          class="close-modal"
+          data-close-shortcuts
+          aria-label="Close shortcuts"
+        >
+          ×</button
+        ><span class="eyebrow">quick controls</span>
+        <h2 id="shortcutTitle">Keyboard shortcuts</h2>
+        <div class="shortcut-list">
+          <div><span>Numbers & operators</span><b>0–9 + − × ÷</b></div>
+          <div><span>Calculate</span><b>Enter or =</b></div>
+          <div><span>Delete one</span><b>Backspace</b></div>
+          <div><span>Clear everything</span><b>Escape</b></div>
+          <div><span>Open shortcuts</span><b>⌘ K</b></div>
+        </div>
+        <p>Tip: click any item in History to use that answer again.</p>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

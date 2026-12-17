@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Frame — a responsive image gallery with filters and lightbox navigation."
+    />
+    <title>Frame — Everyday Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-glow glow-a"></div>
+    <div class="page-glow glow-b"></div>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top"
+          ><span class="brand-mark">F</span
+          ><span>frame<span class="dot">.</span></span></a
+        >
+        <nav><a href="#gallery">Gallery</a><a href="#about">About</a></nav>
+        <button class="nav-button" id="shuffleButton">
+          Shuffle <span>✳</span>
+        </button>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"><i></i> everyday scenes / 2026</span>
+            <h1>Everyday<br /><em>in focus.</em></h1>
+            <p>
+              A simple collection of sky, land, mountains, people, and childhood
+              joy. Move through the archive at your own pace.
+            </p>
+            <a href="#gallery" class="hero-link"
+              >Enter the gallery <span>↓</span></a
+            >
+          </div>
+          <div class="hero-collage" aria-label="Everyday image gallery preview">
+            <div class="collage-card card-one">
+              <img
+                src="assets/images/sky-sunset-1.jpg"
+                alt="Headphones on a warm coral background"
+              />
+            </div>
+            <div class="collage-card card-two">
+              <img
+                src="assets/images/mountain-cloud-peaks.jpg"
+                alt="White sneakers in a minimal studio"
+              />
+            </div>
+            <div class="collage-card card-three">
+              <img
+                src="assets/images/people-park-circle.jpg"
+                alt="Smartwatch worn on a wrist"
+              />
+            </div>
+            <span class="collage-note note-one">selected / 08</span
+            ><span class="collage-note note-two">tap to explore ↗</span>
+          </div>
+        </div>
+      </section>
+      <section class="gallery-section" id="gallery">
+        <div class="container">
+          <div class="gallery-head">
+            <div>
+              <span class="eyebrow">the collection</span>
+              <h2>Look closer.</h2>
+            </div>
+            <p>Filter the archive or open any frame for a full-screen view.</p>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter gallery">
+            <button class="filter active" data-filter="all">
+              All frames <span>30</span></button
+            ><button class="filter" data-filter="sky">
+              Sky <span>06</span></button
+            ><button class="filter" data-filter="land">
+              Land <span>06</span></button
+            ><button class="filter" data-filter="mountains">
+              Mountains <span>06</span></button
+            ><button class="filter" data-filter="people">
+              People <span>06</span></button
+            ><button class="filter" data-filter="children">
+              Children <span>06</span>
+            </button>
+          </div>
+          <div class="gallery-grid" id="galleryGrid">
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="0"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Sunset Cloudbreak image"
+              >
+                <img
+                  src="assets/images/sky-sunset-1.jpg"
+                  alt="Sunset Cloudbreak, sky image"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>01 / sky</span><b>Sunset Cloudbreak</b
+                ><small>last light</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="1">
+              <button class="image-button" aria-label="Open Farm Light image">
+                <img
+                  src="assets/images/land-farm-sunset.jpg"
+                  alt="Farm Light, land image"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>02 / land</span><b>Farm Light</b
+                ><small>open country</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="2"
+            >
+              <button class="image-button" aria-label="Open Cloud Peaks image">
+                <img
+                  src="assets/images/mountain-cloud-peaks.jpg"
+                  alt="Cloud Peaks, mountains image"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>03 / mountains</span><b>Cloud Peaks</b
+                ><small>above the valley</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="3"
+            >
+              <button class="image-button" aria-label="Open Park Circle image">
+                <img
+                  src="assets/images/people-park-circle.jpg"
+                  alt="Park Circle, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>04 / people</span><b>Park Circle</b
+                ><small>together outside</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="4"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Skateboard Day image"
+              >
+                <img
+                  src="assets/images/children-skateboard-day.jpg"
+                  alt="Skateboard Day, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>05 / children</span><b>Skateboard Day</b
+                ><small>small adventures</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="5"
+            >
+              <button class="image-button" aria-label="Open Lake Mirror image">
+                <img
+                  src="assets/images/sky-lake-reflection.jpg"
+                  alt="Lake Mirror, sky image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>06 / sky</span><b>Lake Mirror</b
+                ><small>where sky lands</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="6">
+              <button
+                class="image-button"
+                aria-label="Open The Living Land image"
+              >
+                <img
+                  src="assets/images/land-planet.jpg"
+                  alt="The Living Land, land image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>07 / land</span><b>The Living Land</b
+                ><small>our wide world</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="7"
+            >
+              <button class="image-button" aria-label="Open Green Hills image">
+                <img
+                  src="assets/images/mountain-green-hills.jpg"
+                  alt="Green Hills, mountains image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>08 / mountains</span><b>Green Hills</b
+                ><small>soft horizons</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="8"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Shared Laughter image"
+              >
+                <img
+                  src="assets/images/people-shared-laughter.jpg"
+                  alt="Shared Laughter, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>09 / people</span><b>Shared Laughter</b
+                ><small>good company</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="9"
+            >
+              <button class="image-button" aria-label="Open Family Game image">
+                <img
+                  src="assets/images/children-family-game.jpg"
+                  alt="Family Game, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>10 / children</span><b>Family Game</b
+                ><small>a sunny afternoon</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="10"
+            >
+              <button class="image-button" aria-label="Open Cloud Dawn image">
+                <img
+                  src="assets/images/sky-cloud-dawn.jpg"
+                  alt="Cloud Dawn, sky image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>11 / sky</span><b>Cloud Dawn</b
+                ><small>before the day</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="11">
+              <button class="image-button" aria-label="Open Valley Study image">
+                <img
+                  src="assets/images/land-valley.jpg"
+                  alt="Valley Study, land image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>12 / land</span><b>Valley Study</b
+                ><small>quiet distance</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="12"
+            >
+              <button class="image-button" aria-label="Open Cascade image">
+                <img
+                  src="assets/images/mountain-cascade.jpg"
+                  alt="Cascade, mountains image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>13 / mountains</span><b>Cascade</b
+                ><small>cold air, clear view</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="13"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Sunday Picnic image"
+              >
+                <img
+                  src="assets/images/people-sunday-picnic.jpg"
+                  alt="Sunday Picnic, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>14 / people</span><b>Sunday Picnic</b
+                ><small>music in the grass</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="14"
+            >
+              <button class="image-button" aria-label="Open Small Joy image">
+                <img
+                  src="assets/images/children-small-joy.jpg"
+                  alt="Small Joy, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>15 / children</span><b>Small Joy</b
+                ><small>the best kind</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="15"
+            >
+              <button class="image-button" aria-label="Open Blue Horizon image">
+                <img
+                  src="assets/images/sky-horizon.jpg"
+                  alt="Blue Horizon, sky image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>16 / sky</span><b>Blue Horizon</b
+                ><small>a line of calm</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="16">
+              <button class="image-button" aria-label="Open Open Country image">
+                <img
+                  src="assets/images/land-open-country.jpg"
+                  alt="Open Country, land image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>17 / land</span><b>Open Country</b
+                ><small>room to breathe</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="17"
+            >
+              <button class="image-button" aria-label="Open Lush Peaks image">
+                <img
+                  src="assets/images/mountain-lush-peaks.jpg"
+                  alt="Lush Peaks, mountains image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>18 / mountains</span><b>Lush Peaks</b
+                ><small>green after rain</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="18"
+            >
+              <button class="image-button" aria-label="Open Fireside image">
+                <img
+                  src="assets/images/people-fireside.jpg"
+                  alt="Fireside, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>19 / people</span><b>Fireside</b
+                ><small>stay a little longer</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="19"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Blue Sky Friends image"
+              >
+                <img
+                  src="assets/images/children-blue-sky.jpg"
+                  alt="Blue Sky Friends, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>20 / children</span><b>Blue Sky Friends</b
+                ><small>nothing but laughter</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="20"
+            >
+              <button class="image-button" aria-label="Open Pink Hour image">
+                <img
+                  src="assets/images/sky-pink-hour.jpg"
+                  alt="Pink Hour, sky image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>21 / sky</span><b>Pink Hour</b><small>soft edges</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="21">
+              <button class="image-button" aria-label="Open Meadow Path image">
+                <img
+                  src="assets/images/land-meadow.jpg"
+                  alt="Meadow Path, land image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>22 / land</span><b>Meadow Path</b
+                ><small>slow morning</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="22"
+            >
+              <button class="image-button" aria-label="Open Tatra image">
+                <img
+                  src="assets/images/mountain-tatra.jpg"
+                  alt="Tatra, mountains image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>23 / mountains</span><b>Tatra</b
+                ><small>a long way up</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="23"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Friends in Frame image"
+              >
+                <img
+                  src="assets/images/people-friends-frame.jpg"
+                  alt="Friends in Frame, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>24 / people</span><b>Friends in Frame</b
+                ><small>one for the album</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="24"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Bench Laughter image"
+              >
+                <img
+                  src="assets/images/children-bench-laughter.jpg"
+                  alt="Bench Laughter, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>25 / children</span><b>Bench Laughter</b
+                ><small>a shared joke</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="sky"
+              data-index="25"
+            >
+              <button class="image-button" aria-label="Open Blue Air image">
+                <img
+                  src="assets/images/sky-blue-clouds.jpg"
+                  alt="Blue Air, sky image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>26 / sky</span><b>Blue Air</b
+                ><small>light overhead</small>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="land" data-index="26">
+              <button class="image-button" aria-label="Open Green Field image">
+                <img
+                  src="assets/images/land-green-field.jpg"
+                  alt="Green Field, land image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>27 / land</span><b>Green Field</b
+                ><small>after the rain</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="mountains"
+              data-index="27"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Mountain Lake image"
+              >
+                <img
+                  src="assets/images/mountain-lake.jpg"
+                  alt="Mountain Lake, mountains image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>28 / mountains</span><b>Mountain Lake</b
+                ><small>still water, wild view</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-wide"
+              data-category="people"
+              data-index="28"
+            >
+              <button
+                class="image-button"
+                aria-label="Open Community Light image"
+              >
+                <img
+                  src="assets/images/people-community-light.jpg"
+                  alt="Community Light, people image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>29 / people</span><b>Community Light</b
+                ><small>many voices</small>
+              </div>
+            </article>
+            <article
+              class="gallery-card card-tall"
+              data-category="children"
+              data-index="29"
+            >
+              <button class="image-button" aria-label="Open Summer Smile image">
+                <img
+                  src="assets/images/children-summer-smile.jpg"
+                  alt="Summer Smile, children image"
+                  loading="lazy"
+                /><span class="image-shade"></span
+                ><span class="view-label">View frame ↗</span>
+              </button>
+              <div class="card-meta">
+                <span>30 / children</span><b>Summer Smile</b
+                ><small>free as the day</small>
+              </div>
+            </article>
+          </div>
+          <div class="gallery-foot">
+            <span><i class="live-dot"></i> 30 frames in the archive</span
+            ><button class="text-link" id="randomFrame">
+              Open a random frame ↗
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="about-section" id="about">
+        <div class="container about-grid">
+          <div>
+            <span class="eyebrow">about the archive</span>
+            <h2>Good images<br />leave a little <em>space.</em></h2>
+          </div>
+          <div>
+            <p>
+              Frame is a small frontend gallery experiment built around the
+              simple pleasure of looking closer. Every frame holds an ordinary
+              moment: a sky, a field, a mountain, a gathering, or a child at
+              play.
+            </p>
+            <a class="text-link" href="#gallery">Back to the collection ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <span>© 2026 Frame Gallery</span><span>Your best picture viewer.</span>
+      </div>
+    </footer>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close></div>
+      <div
+        class="lightbox-content"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Image viewer"
+      >
+        <button
+          class="lightbox-close"
+          data-close
+          aria-label="Close image viewer"
+        >
+          ×</button
+        ><button
+          class="lightbox-arrow prev"
+          id="prevButton"
+          aria-label="Previous image"
+        >
+          ←
+        </button>
+        <figure>
+          <img id="lightboxImage" src="" alt="" />
+          <figcaption>
+            <div>
+              <span id="lightboxCategory"></span>
+              <h3 id="lightboxTitle"></h3>
+            </div>
+            <span id="lightboxCount"></span>
+          </figcaption>
+        </figure>
+        <button
+          class="lightbox-arrow next"
+          id="nextButton"
+          aria-label="Next image"
+        >
+          →
+        </button>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
