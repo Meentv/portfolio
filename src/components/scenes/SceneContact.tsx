@@ -58,10 +58,10 @@ export const SceneContact: React.FC = () => {
           <div className="lg:col-span-6 space-y-8">
             <div className="space-y-4">
               <div className="font-mono-tech text-xs tracking-[0.22em] text-[#A7DDE1] uppercase">
-                06 · The Final Environment
+                06 · Get In Touch
               </div>
               <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#E8E7E2] text-balance">
-                HAVE SOMETHING WORTH BUILDING?
+                HAVE AN IDEA WORTH BUILDING?
               </h2>
               <p className="font-editorial italic text-2xl sm:text-3xl text-[#A7DDE1]">
                 Let&apos;s make it real.
@@ -173,10 +173,10 @@ export const SceneContact: React.FC = () => {
           <div className="lg:col-span-6 brushed-panel rounded-xl p-6 sm:p-8 space-y-5">
             <div>
               <h3 className="font-display text-xl font-bold text-[#E8E7E2]">
-                Start a Conversation
+                Send a Message
               </h3>
               <p className="mt-1 text-sm text-[#9D9DA6]">
-                Draft your note here and open it directly in your email client or WhatsApp.
+                Write a quick note below and open it directly in your email or WhatsApp.
               </p>
             </div>
 

@@ -111,7 +111,7 @@ export const ArchitecturalPortrait: React.FC<ArchitecturalPortraitProps> = ({
             {variant === 'about' ? 'Al-Hikmah University · CS' : 'Ideas Into Reality'}
           </span>
           <span className="font-mono-tech text-[10px] tracking-[0.2em] text-[#7770E8]">
-            {variant === 'about' ? '05 / PERSON' : '01 / ARRIVAL'}
+            {variant === 'about' ? '05 / ABOUT' : '01 / INTRO'}
           </span>
         </div>
       </div>

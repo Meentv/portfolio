@@ -3,10 +3,13 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { PROJECTS, type ProjectCaseStudy } from './data/portfolioData';
 import { useExperienceState } from './hooks/useExperienceState';
+import { EntryThreshold } from './components/ui/EntryThreshold';
 import { Navbar } from './components/ui/Navbar';
+import { SpatialHudDock } from './components/ui/SpatialHudDock';
 import { SceneArrival } from './components/scenes/SceneArrival';
 import { SceneMovingWorld } from './components/scenes/SceneMovingWorld';
 import { SceneTransformation } from './components/scenes/SceneTransformation';
+import { SceneDisciplines } from './components/scenes/SceneDisciplines';
 import { SceneWork } from './components/scenes/SceneWork';
 import { SceneAbout } from './components/scenes/SceneAbout';
 import { SceneContact } from './components/scenes/SceneContact';
@@ -27,8 +30,17 @@ export function App() {
   const pointerRef = useRef({ x: 0, y: 0 });
   const containerRef = useRef<HTMLDivElement>(null);
 
+  // Show Alameen Ahmed's name clearly on an entry gateway before entering the portfolio
+  const [hasEntered, setHasEntered] = useState(false);
+  const [cinemaPlaying, setCinemaPlaying] = useState(false);
+
   const [activeScene, setActiveScene] = useState(1);
   const [selectedProject, setSelectedProject] = useState<ProjectCaseStudy | null>(null);
+  const [hoveredProject, setHoveredProject] = useState<ProjectCaseStudy | null>(null);
+  const [freeOrbit, setFreeOrbit] = useState(false);
+  const [accentHex, setAccentHex] = useState('#7770E8');
+
+  const canUse3D = webglSupported && !reducedMotion;
 
   // Master scroll timeline driving the 3D world and tracking the active scene (1..6)
   useEffect(() => {
@@ -62,6 +74,64 @@ export function App() {
     };
   }, []);
 
+  // Refresh ScrollTrigger measurements cleanly right after entering past the threshold gate
+  useEffect(() => {
+    if (!hasEntered) return;
+    const id = window.setTimeout(() => ScrollTrigger.refresh(), 120);
+    return () => window.clearTimeout(id);
+  }, [hasEntered]);
+
+  // Guided 3D Cinema Tour auto-scroll (pauses cleanly on any manual wheel/touch/key input)
+  useEffect(() => {
+    if (!cinemaPlaying || reducedMotion || !hasEntered || freeOrbit || selectedProject) {
+      return;
+    }
+
+    let rafId = 0;
+    let lastTime = performance.now();
+
+    // If already at the very bottom, smoothly reset to top before touring
+    const maxScroll = Math.max(
+      1,
+      document.documentElement.scrollHeight - window.innerHeight
+    );
+    if (window.scrollY >= maxScroll - 8) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    const tick = (now: number) => {
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+      const limit = Math.max(
+        1,
+        document.documentElement.scrollHeight - window.innerHeight
+      );
+      const speedPxPerSec = 155;
+      const nextY = Math.min(limit, window.scrollY + speedPxPerSec * dt);
+      window.scrollTo(0, nextY);
+
+      if (nextY >= limit - 2) {
+        setCinemaPlaying(false);
+        return;
+      }
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const stopTourOnUserInput = () => {
+      setCinemaPlaying(false);
+    };
+
+    rafId = requestAnimationFrame(tick);
+    window.addEventListener('wheel', stopTourOnUserInput, { passive: true });
+    window.addEventListener('touchstart', stopTourOnUserInput, { passive: true });
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener('wheel', stopTourOnUserInput);
+      window.removeEventListener('touchstart', stopTourOnUserInput);
+    };
+  }, [cinemaPlaying, reducedMotion, hasEntered, freeOrbit, selectedProject]);
+
   // Pointer coordinates normalized to [-1, 1] for subtle sculpture & camera reactivity
   useEffect(() => {
     if (reducedMotion || deviceTier === 'mobile') return;
@@ -73,15 +143,83 @@ export function App() {
     return () => window.removeEventListener('pointermove', onPointerMove);
   }, [reducedMotion, deviceTier]);
 
-  const handleNavigate = useCallback((targetId: string) => {
-    const el = document.getElementById(targetId);
-    if (!el) return;
-    el.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+  // Escape exits 3D orbit mode when no modal is open
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && freeOrbit && !selectedProject) {
+        setFreeOrbit(false);
+        setHoveredProject(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [freeOrbit, selectedProject]);
+
+  // Sync chamber lighting with hovered WebGL project cartridge
+  useEffect(() => {
+    if (hoveredProject) {
+      setAccentHex(hoveredProject.accentColor);
+    } else if (freeOrbit) {
+      setAccentHex('#7770E8');
+    }
+  }, [hoveredProject, freeOrbit]);
+
+  const handleEnterPortfolio = useCallback(
+    (startTour: boolean) => {
+      setHasEntered(true);
+      if (startTour && !reducedMotion) {
+        setCinemaPlaying(true);
+      }
+    },
+    [reducedMotion]
+  );
+
+  const handleNavigate = useCallback(
+    (targetId: string) => {
+      setCinemaPlaying(false);
+      setFreeOrbit(false);
+      setHoveredProject(null);
+      const el = document.getElementById(targetId);
+      if (!el) return;
+      el.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+    },
+    [reducedMotion]
+  );
+
+  const handleOpenProject = useCallback((project: ProjectCaseStudy) => {
+    setCinemaPlaying(false);
+    setFreeOrbit(false);
+    setHoveredProject(null);
+    setSelectedProject(project);
+    setAccentHex(project.accentColor);
+  }, []);
+
+  const handleToggleFreeOrbit = useCallback(() => {
+    if (!canUse3D) return;
+    setCinemaPlaying(false);
+    setFreeOrbit((prev) => {
+      if (prev) setHoveredProject(null);
+      return !prev;
+    });
+  }, [canUse3D]);
+
+  const handleToggleCinema = useCallback(() => {
+    if (reducedMotion) return;
+    setFreeOrbit(false);
+    setHoveredProject(null);
+    setCinemaPlaying((prev) => !prev);
   }, [reducedMotion]);
 
   return (
     <div ref={containerRef} className="relative min-h-screen bg-[#090A0F] text-[#E8E7E2]">
-      {/* Real-Time 3D World Layer */}
+      {/* Pre-Entry Name Threshold Gateway */}
+      <EntryThreshold
+        isOpen={!hasEntered}
+        reducedMotion={reducedMotion}
+        onEnter={handleEnterPortfolio}
+      />
+
+      {/* Real-Time 3D World Canvas */}
       <Suspense
         fallback={
           <div
@@ -97,39 +235,83 @@ export function App() {
           reducedMotion={reducedMotion}
           webglSupported={webglSupported}
           isSoftwareGl={isSoftwareGl}
+          freeOrbit={freeOrbit}
+          accentHex={accentHex}
+          onSelectProject={handleOpenProject}
+          onHoverProject={setHoveredProject}
         />
       </Suspense>
 
-      {/* Fixed Minimal 3-Zone Top Navigation */}
-      <Navbar activeScene={activeScene} onNavigate={handleNavigate} />
+      {/* Fixed Minimal Top Navigation */}
+      <Navbar
+        activeScene={activeScene}
+        cinemaPlaying={cinemaPlaying}
+        canUse3D={canUse3D}
+        onNavigate={handleNavigate}
+        onToggleCinema={handleToggleCinema}
+      />
+
+      {/* Collapsible Spatial HUD Dock & 3D Controls */}
+      <SpatialHudDock
+        activeScene={activeScene}
+        freeOrbit={freeOrbit}
+        cinemaPlaying={cinemaPlaying}
+        canUse3D={canUse3D}
+        hoveredProject={hoveredProject}
+        onNavigate={handleNavigate}
+        onToggleFreeOrbit={handleToggleFreeOrbit}
+        onToggleCinema={handleToggleCinema}
+        onSelectProject={handleOpenProject}
+      />
 
       {/* Six Interconnected Journey Scenes */}
-      <main className="relative z-10">
-        <SceneArrival onNavigate={handleNavigate} reducedMotion={reducedMotion} />
+      <main
+        className={`relative z-10 transition-opacity duration-300 ${
+          freeOrbit ? 'opacity-15 pointer-events-none' : 'opacity-100'
+        }`}
+      >
+        <SceneArrival
+          onNavigate={handleNavigate}
+          onStartCinemaTour={() => setCinemaPlaying(true)}
+          reducedMotion={reducedMotion}
+        />
         <div className="hairline-divider" aria-hidden="true" />
         <SceneMovingWorld
           reducedMotion={reducedMotion}
-          onSelectProject={setSelectedProject}
+          onSelectProject={handleOpenProject}
         />
         <div className="hairline-divider" aria-hidden="true" />
         <SceneTransformation
           reducedMotion={reducedMotion}
-          onSelectProject={setSelectedProject}
+          canUse3D={canUse3D}
+          onSelectProject={handleOpenProject}
+          onToggleFreeOrbit={handleToggleFreeOrbit}
+          onFocusAccent={setAccentHex}
+        />
+        <SceneDisciplines reducedMotion={reducedMotion} />
+        <SceneWork
+          reducedMotion={reducedMotion}
+          onSelectProject={handleOpenProject}
+          onFocusAccent={setAccentHex}
         />
         <div className="hairline-divider" aria-hidden="true" />
-        <SceneWork onSelectProject={setSelectedProject} />
-        <div className="hairline-divider" aria-hidden="true" />
-        <SceneAbout reducedMotion={reducedMotion} />
+        <SceneAbout
+          reducedMotion={reducedMotion}
+          onSelectProject={handleOpenProject}
+        />
         <div className="hairline-divider" aria-hidden="true" />
         <SceneContact />
       </main>
 
-      {/* Dedicated Case Study Environment Modal */}
+      {/* Dedicated Project Details Modal */}
       <ProjectCaseStudyModal
         project={selectedProject}
         allProjects={PROJECTS}
-        onClose={() => setSelectedProject(null)}
-        onSwitchProject={setSelectedProject}
+        onClose={() => {
+          setSelectedProject(null);
+          setAccentHex('#7770E8');
+        }}
+        onSwitchProject={handleOpenProject}
       />
     </div>
   );

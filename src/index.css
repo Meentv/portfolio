@@ -17,13 +17,13 @@
     color: #E8E7E2;
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   body {
     background-color: #090A0F;
     color: #E8E7E2;
-    overflow-x: hidden;
+    overflow-x: clip;
     min-height: 100vh;
   }
 
@@ -44,6 +44,14 @@
 .font-mono-tech {
   font-family: 'JetBrains Mono', monospace;
   font-variant-numeric: tabular-nums;
+}
+
+/* Chrome-silver to glacial-ice gradient display headline */
+.hero-heading {
+  background: linear-gradient(180deg, #E8E7E2 0%, #A7DDE1 55%, #7770E8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Smoked glass surface without backdrop-filter over WebGL to avoid software-GL stalls */

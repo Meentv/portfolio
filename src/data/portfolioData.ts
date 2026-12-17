@@ -38,13 +38,13 @@ export const PROFILE = {
   fullName: 'Alameen Ahmed',
   headline: 'I BUILD WHAT IDEAS BECOME.',
   introLead:
-    "I'm Alameen Ahmed. Developer and problem solver creating digital experiences, products and technology.",
+    "Hi, I'm Alameen Ahmed. I build modern websites, apps, and interactive 3D experiences that turn ideas into real products.",
   roleLines: ['Developer.', 'Problem solver.', 'Builder.'],
   education: 'Computer Science undergraduate at Al-Hikmah University',
   bioParagraphs: [
-    "I'm Alameen Ahmed, a Computer Science undergraduate at Al-Hikmah University who cares deeply about turning raw concepts into working software.",
-    'I approach development from both structure and feel: writing clean frontend and full-stack code while shaping interfaces that feel deliberate, clear, and responsive.',
-    'My focus spans web development, full-stack systems, artificial intelligence, and building digital products designed to solve real-world problems.',
+    "I'm Alameen Ahmed, a Computer Science student at Al-Hikmah University who loves turning simple ideas into real, working software.",
+    'I care about both how code runs and how a screen feels: writing clean frontend and full-stack code while making every page clear, fast, and easy to use.',
+    'My focus includes web development, full-stack apps, artificial intelligence, and building digital products that solve everyday problems.',
   ],
   interests: [
     'Web development',
